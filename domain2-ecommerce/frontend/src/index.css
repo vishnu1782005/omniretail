@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Plus Jakarta Sans', sans-serif; color: #1a1a1a; background: #f9f9f7; }
+  ::-webkit-scrollbar { width: 4px; } ::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 2px; }
+}
+
+@layer components {
+  .btn         { @apply inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-sm font-semibold cursor-pointer transition-all duration-150 border-none; }
+  .btn-brand   { @apply bg-brand text-white hover:bg-brand-dark; }
+  .btn-outline { @apply bg-white text-brand border-2 border-brand hover:bg-brand hover:text-white; }
+  .btn-ghost   { @apply bg-transparent text-gray-500 border border-gray-200 hover:bg-gray-50; }
+  .btn-danger  { @apply bg-danger text-white; }
+  .btn-sm      { @apply px-3 py-1.5 text-xs; }
+  .btn-lg      { @apply px-6 py-3 text-base; }
+
+  .input  { @apply w-full bg-white border border-gray-200 rounded-lg px-3 py-2.5 text-sm outline-none transition-all focus:border-brand focus:ring-2 focus:ring-brand/10; }
+  .select { @apply w-full bg-white border border-gray-200 rounded-lg px-3 py-2.5 text-sm outline-none cursor-pointer focus:border-brand; }
+  .label  { @apply block text-xs font-semibold uppercase tracking-wide text-gray-400 mb-1.5; }
+
+  .card      { @apply bg-white border border-gray-100 rounded-xl shadow-sm; }
+  .product-card { @apply bg-white border border-gray-100 rounded-xl overflow-hidden hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 cursor-pointer; }
+
+  .badge       { @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold; }
+  .badge-brand { @apply bg-brand/10 text-brand; }
+  .badge-amber { @apply bg-amber-100 text-amber-700; }
+  .badge-red   { @apply bg-danger/10 text-danger; }
+  .badge-gray  { @apply bg-gray-100 text-gray-600; }
+
+  .nav-link    { @apply text-gray-600 hover:text-brand text-sm font-medium transition-colors; }
+  .nav-link.active { @apply text-brand font-semibold; }
+
+  .section-title { @apply text-2xl font-bold text-gray-800 mb-1; }
+  .section-sub   { @apply text-sm text-gray-400 mb-6; }
+
+  .container-main { @apply max-w-7xl mx-auto px-4 sm:px-6; }
+}
