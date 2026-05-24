@@ -1,6 +1,6 @@
 import { NavLink, useNavigate } from 'react-router-dom';
 import { useAuth } from '../../context/AuthContext';
-import { LayoutDashboard, ShoppingCart, Package, Truck, BookOpen, Tag, Users, ClipboardList, BarChart2, LogOut, Layers } from 'lucide-react';
+import { LayoutDashboard, ShoppingCart, Package, Truck, BookOpen, Tag, Users, ClipboardList, BarChart2, LogOut, Layers, Megaphone } from 'lucide-react';
 
 const navItems = [
   { section: null, items: [{ label: 'Dashboard', icon: LayoutDashboard, to: '/' }] },
@@ -20,6 +20,7 @@ const navItems = [
       { label: 'Reports',         icon: BarChart2,  to: '/reports' },
       { label: 'Order Management',icon: ClipboardList, to: '/orders' },
       { label: 'E-Com Analytics', icon: Layers,     to: '/analytics' },
+      { label: 'Meta Ads',        icon: Megaphone,  to: '/meta-ads' },
     ]
   },
 ];

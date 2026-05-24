@@ -82,4 +82,13 @@ export const ecommerceAPI = {
   updateOrderStatus: (id, d) => api.put(`/ecommerce/orders/${id}/status`, d),
 };
 
+export const metaAdsAPI = {
+  getAuthUrl:   () => api.get('/meta-ads/auth-url'),
+  getStatus:    () => api.get('/meta-ads/status'),
+  getAccounts:  () => api.get('/meta-ads/accounts'),
+  getCampaigns: (accountId) => api.get('/meta-ads/campaigns', { params: { accountId } }),
+  getInsights:  (accountId, datePreset) => api.get('/meta-ads/insights', { params: { accountId, datePreset } }),
+  disconnect:   () => api.delete('/meta-ads/disconnect'),
+};
+
 export default api;

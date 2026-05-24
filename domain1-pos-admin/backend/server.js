@@ -23,6 +23,7 @@ app.use('/api/promotions',  require('./routes/promotions'));
 app.use('/api/vendors',     require('./routes/vendors'));
 app.use('/api/staff',       require('./routes/staff'));
 app.use('/api/ecommerce',   require('./routes/ecommerce'));
+app.use('/api/meta-ads',   require('./routes/metaAds'));
 
 // Health check
 app.get('/api/health', (req, res) => res.json({ status: 'ok', domain: 'POS & Admin', time: new Date() }));

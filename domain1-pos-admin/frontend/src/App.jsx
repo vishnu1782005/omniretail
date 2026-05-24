@@ -15,6 +15,7 @@ import Shift        from './pages/Shift';
 import Reports      from './pages/Reports';
 import Analytics   from './pages/Analytics';
 import Orders      from './pages/Orders';
+import MetaAds     from './pages/MetaAds';
 
 function PrivateRoute({ children }) {
   const { staff, loading } = useAuth();
@@ -41,6 +42,7 @@ function AppShell() {
             <Route path="/reports"      element={<Reports />} />
             <Route path="/analytics"   element={<Analytics />} />
             <Route path="/orders"      element={<Orders />} />
+            <Route path="/meta-ads"    element={<MetaAds />} />
             <Route path="*"             element={<Navigate to="/" replace />} />
           </Routes>
         </main>
